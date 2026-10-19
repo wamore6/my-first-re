@@ -1,0 +1,7 @@
+# 核心依赖
+alpaca-py>=0.28.0        # Alpaca Paper 交易 + 行情 SDK
+openai>=1.40.0           # 通过 OpenAI 兼容接口调用 OpenRouter
+python-dotenv>=1.0.1     # 读取 .env
+
+# 可选：如需自行做更复杂的指标计算
+# pandas>=2.2.0
